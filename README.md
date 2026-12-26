@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyses the 2022 sales data of Vrinda Store.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 *Note: the monthly chart in this screenshot shows January to August only.*
 
@@ -26,4 +26,4 @@ Focus marketing on women buyers in the top three states, mainly through Amazon, 
 ## Tools
 Microsoft Excel: PivotTables, PivotCharts and slicers.
 
-![Data sample](images/data.png)
+![Data sample](data.png)
