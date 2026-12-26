@@ -1,6 +1,6 @@
 # Retail Sales Analysis
 
-An interactive Excel dashboard that analyses the 2022 sales data of Vrinda Store.
+An interactive Excel dashboard that analyses the sales data of Vrinda Store.
 
 ![Dashboard](dashboard.png)
 
