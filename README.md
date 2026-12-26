@@ -31,3 +31,5 @@ Focus marketing on women buyers in the top three states, mainly through Amazon, 
 Microsoft Excel: PivotTables, PivotCharts and slicers.
 
 ![Data sample](data.png)
+<img width="1366" height="768" alt="Screenshot 2026-12-26 133803" src="https://github.com/user-attachments/assets/7df973c8-ea08-4b29-b6d4-6d6fd9c9f6b8" />
+
