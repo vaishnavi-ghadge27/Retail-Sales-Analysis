@@ -6,7 +6,11 @@ An interactive Excel dashboard that analyses the 2022 sales data of Vrinda Store
 
 *Note: the monthly chart in this screenshot shows January to August only.*
 
-[Watch the demo video](dashboard-demo.mp4)
+
+
+https://github.com/user-attachments/assets/3e92da48-acf3-49fd-b10c-65af0a8111a3
+
+
 
 ## Questions answered
 - How do orders and sales change by month?
