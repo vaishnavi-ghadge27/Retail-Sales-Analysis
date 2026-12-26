@@ -4,7 +4,7 @@ An interactive Excel dashboard that analyses the sales data of Vrinda Store.
 
 ![Dashboard](dashboard.png)
 
-*Note: the monthly chart in this screenshot shows January to August only.*
+
 
 
 
